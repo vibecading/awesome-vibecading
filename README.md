@@ -30,6 +30,7 @@ Part of [VibeCADing](https://vibecading.io), an open innovation lab for AI-nativ
 - [RhinoAI](https://github.com/mcneel/RhinoAI) (377 stars): Official AI integration for Rhino from McNeel, with documentation
 - [cordyceps](https://github.com/brookstalley/cordyceps) (107 stars): MCP server for Grasshopper: add and wire components, set values, bake, render
 - [rhino-mcp](https://github.com/tanishqbhattad/rhino-mcp) (32 stars): Rhino 8 MCP server aimed at architectural modelling
+- [Grasshopper Site Ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker) (0 stars): Codex skill for generating housing layouts from site boundaries in Grasshopper and switching the Rhino preview by rank
 
 ### Revit
 
